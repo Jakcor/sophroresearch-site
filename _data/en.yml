@@ -1,0 +1,23 @@
+name: English
+title: Caycedian Sophrology Research Unit
+description: "Scientific Council of Caycedian Sophrology: research programme, bilingual bulletin, publications."
+council: Scientific Council of Caycedian Sophrology
+nav: {research: Research, publications: Publications, news: News, blog: Blog, contact: Contact}
+hero_title: Studying lived experience with the rigour of the health sciences
+hero_text: The Scientific Council of Caycedian Sophrology runs a qualitative and quantitative research programme on the effects and mechanisms of Caycedian sophrology.
+research_title: Research areas
+areas:
+  - {title: Qualitative research, text: "Phenodescription, Caycedian Vivantial Sophro-Analysis (SAVC), coding of first-person descriptions and inter-rater validation."}
+  - {title: Quantitative research, text: "Validated French-language measurement scales, psychometrics, cohort studies and clinical studies."}
+  - {title: Interdisciplinary dialogue, text: "Phenomenology, first-person research, neuroscience of consciousness, integrative health."}
+publications_title: Publications
+publications:
+  - {label: "Bulletin no. 2", title: "Sound and phroneme as vivantial strategies"}
+  - {label: "Bulletin no. 1", title: "Scientific Council Bulletin, issue 1"}
+news_title: News
+news:
+  - {label: October 2026, title: "Sofrocay Autumn University, 23 to 25 October 2026: first plenary meeting of the Council"}
+blog_title: Blog
+blog_latest: Latest blog posts
+blog_all: All posts
+contact_title: Contact

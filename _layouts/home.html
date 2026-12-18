@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}
+{%- assign lang_posts = site.posts | where: "lang", page.lang -%}
+<div class="hero">
+  <h1>{{ t.hero_title }}</h1>
+  <p>{{ t.hero_text }}</p>
+</div>
+
+<section id="research">
+  <h2>{{ t.research_title }}</h2>
+  <div class="grid">{% for a in t.areas %}
+    <div class="card"><h3>{{ a.title }}</h3><p>{{ a.text }}</p></div>{% endfor %}
+  </div>
+</section>
+
+<section id="publications">
+  <h2>{{ t.publications_title }}</h2>
+  <ul class="posts">{% for p in t.publications %}
+    <li><span class="date">{{ p.label }}</span><br>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}<span>{{ p.title }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+</section>
+
+<section id="news">
+  <h2>{{ t.news_title }}</h2>
+  <ul class="posts">{% for n in t.news %}
+    <li><span class="date">{{ n.label }}</span><br>{% if n.url %}<a href="{{ n.url }}">{{ n.title }}</a>{% else %}<span>{{ n.title }}</span>{% endif %}</li>{% endfor %}
+  </ul>
+</section>
+{% if lang_posts.size > 0 %}
+<section id="blog">
+  <h2>{{ t.blog_latest }}</h2>
+  <ul class="posts">{% for post in lang_posts limit: 3 %}
+    <li><span class="date">{{ post.date | date: "%d/%m/%Y" }}</span><br><a href="{{ post.url }}">{{ post.title }}</a></li>{% endfor %}
+  </ul>
+  <p><a href="/{{ page.lang }}/blog/">{{ t.blog_all }}</a></p>
+</section>
+{% endif %}
+<section id="contact">
+  <h2>{{ t.contact_title }}</h2>
+  <p><a href="mailto:researchunit@sophroresearch.org">researchunit@sophroresearch.org</a></p>
+</section>

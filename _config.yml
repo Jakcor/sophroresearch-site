@@ -1,0 +1,18 @@
+title: Sofrocay Research Unit
+url: https://sophroresearch.org
+langs: [fr, en, it, de, nl, es]
+markdown: kramdown
+exclude: [README.md, CNAME]
+defaults:
+  - scope: {path: "fr/_posts"}
+    values: {lang: fr, layout: post, permalink: /fr/blog/:year/:title/}
+  - scope: {path: "en/_posts"}
+    values: {lang: en, layout: post, permalink: /en/blog/:year/:title/}
+  - scope: {path: "it/_posts"}
+    values: {lang: it, layout: post, permalink: /it/blog/:year/:title/}
+  - scope: {path: "de/_posts"}
+    values: {lang: de, layout: post, permalink: /de/blog/:year/:title/}
+  - scope: {path: "nl/_posts"}
+    values: {lang: nl, layout: post, permalink: /nl/blog/:year/:title/}
+  - scope: {path: "es/_posts"}
+    values: {lang: es, layout: post, permalink: /es/blog/:year/:title/}
