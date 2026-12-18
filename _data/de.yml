@@ -1,0 +1,23 @@
+name: Deutsch
+title: Forschungseinheit für Caycedianische Sophrologie
+description: "Wissenschaftlicher Rat der Caycedianischen Sophrologie: Forschungsprogramm, zweisprachiges Bulletin, Publikationen."
+council: Wissenschaftlicher Rat der Caycedianischen Sophrologie
+nav: {research: Forschung, publications: Publikationen, news: Aktuelles, blog: Blog, contact: Kontakt}
+hero_title: Gelebte Erfahrung mit der Strenge der Gesundheitswissenschaften erforschen
+hero_text: Der Wissenschaftliche Rat der Caycedianischen Sophrologie führt ein qualitatives und quantitatives Forschungsprogramm zu den Wirkungen und Mechanismen der caycedianischen Sophrologie durch.
+research_title: Forschungsschwerpunkte
+areas:
+  - {title: Qualitative Forschung, text: "Phänodeskription, Caycedianische Vivenzielle Sophro-Analyse (SAVC), Kodierung von Erlebnisbeschreibungen und Validierung zwischen Analytikern."}
+  - {title: Quantitative Forschung, text: "In französischer Sprache validierte Messskalen, Psychometrie, Kohortenstudien und klinische Studien."}
+  - {title: Interdisziplinärer Dialog, text: "Phänomenologie, Forschung in der ersten Person, Neurowissenschaften des Bewusstseins, integrative Gesundheit."}
+publications_title: Publikationen
+publications:
+  - {label: "Bulletin Nr. 2", title: "Klang und Phronem als vivenzielle Strategien"}
+  - {label: "Bulletin Nr. 1", title: "Bulletin des Wissenschaftlichen Rates, Ausgabe 1"}
+news_title: Aktuelles
+news:
+  - {label: Oktober 2026, title: "Herbstuniversität Sofrocay, 23. bis 25. Oktober 2026: erste Plenarsitzung des Rates"}
+blog_title: Blog
+blog_latest: Neueste Blogbeiträge
+blog_all: Alle Beiträge
+contact_title: Kontakt

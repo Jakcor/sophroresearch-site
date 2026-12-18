@@ -1,0 +1,23 @@
+name: Español
+title: Unidad de investigación en sofrología caycediana
+description: "Consejo Científico de la Sofrología Caycediana: programa de investigación, boletín bilingüe, publicaciones."
+council: Consejo Científico de la Sofrología Caycediana
+nav: {research: Investigación, publications: Publicaciones, news: Noticias, blog: Blog, contact: Contacto}
+hero_title: Estudiar la experiencia vivida con el rigor de las ciencias de la salud
+hero_text: El Consejo Científico de la Sofrología Caycediana lleva a cabo un programa de investigación cualitativa y cuantitativa sobre los efectos y los mecanismos de la sofrología caycediana.
+research_title: Líneas de investigación
+areas:
+  - {title: Investigación cualitativa, text: "Fenodescripción, Sofro Análisis Vivencial Caycediano (SAVC), codificación de las descripciones de lo vivido y validación entre analistas."}
+  - {title: Investigación cuantitativa, text: "Escalas de medida validadas en lengua francesa, psicometría, estudios de cohorte y estudios clínicos."}
+  - {title: Diálogo interdisciplinar, text: "Fenomenología, investigación en primera persona, neurociencias de la conciencia, salud integrativa."}
+publications_title: Publicaciones
+publications:
+  - {label: "Boletín n.º 2", title: "El sonido y el fronema como estrategias vivenciales"}
+  - {label: "Boletín n.º 1", title: "Boletín del Consejo Científico, número 1"}
+news_title: Noticias
+news:
+  - {label: Octubre 2026, title: "Universidad de otoño Sofrocay, del 23 al 25 de octubre de 2026: primera reunión plenaria del Consejo"}
+blog_title: Blog
+blog_latest: Últimos artículos del blog
+blog_all: Todos los artículos
+contact_title: Contacto

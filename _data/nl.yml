@@ -1,0 +1,23 @@
+name: Nederlands
+title: Onderzoekseenheid voor Caycediaanse sofrologie
+description: "Wetenschappelijke Raad voor Caycediaanse Sofrologie: onderzoeksprogramma, tweetalig bulletin, publicaties."
+council: Wetenschappelijke Raad voor Caycediaanse Sofrologie
+nav: {research: Onderzoek, publications: Publicaties, news: Nieuws, blog: Blog, contact: Contact}
+hero_title: De beleefde ervaring onderzoeken met de nauwgezetheid van de gezondheidswetenschappen
+hero_text: De Wetenschappelijke Raad voor Caycediaanse Sofrologie voert een kwalitatief en kwantitatief onderzoeksprogramma uit naar de effecten en mechanismen van de caycediaanse sofrologie.
+research_title: Onderzoekslijnen
+areas:
+  - {title: Kwalitatief onderzoek, text: "Fenodescriptie, Caycediaanse Vivantiële Sofro-Analyse (SAVC), codering van beschrijvingen van de beleving en validatie tussen analisten."}
+  - {title: Kwantitatief onderzoek, text: "In het Frans gevalideerde meetschalen, psychometrie, cohortstudies en klinische studies."}
+  - {title: Interdisciplinaire dialoog, text: "Fenomenologie, eerstepersoonsonderzoek, neurowetenschappen van het bewustzijn, integratieve gezondheid."}
+publications_title: Publicaties
+publications:
+  - {label: "Bulletin nr. 2", title: "Klank en fronema als vivantiële strategieën"}
+  - {label: "Bulletin nr. 1", title: "Bulletin van de Wetenschappelijke Raad, nummer 1"}
+news_title: Nieuws
+news:
+  - {label: Oktober 2026, title: "Herfstuniversiteit Sofrocay, 23 tot 25 oktober 2026: eerste plenaire vergadering van de Raad"}
+blog_title: Blog
+blog_latest: Laatste blogberichten
+blog_all: Alle berichten
+contact_title: Contact

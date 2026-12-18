@@ -1,0 +1,23 @@
+name: Français
+title: Unité de recherche en sophrologie caycédienne
+description: "Conseil Scientifique de la Sophrologie Caycédienne : programme de recherche, bulletin bilingue, publications."
+council: Conseil Scientifique de la Sophrologie Caycédienne
+nav: {research: Recherche, publications: Publications, news: Actualités, blog: Blog, contact: Contact}
+hero_title: "Étudier l'expérience vécue avec la rigueur des sciences de la santé"
+hero_text: "Le Conseil Scientifique de la Sophrologie Caycédienne conduit un programme de recherche qualitative et quantitative sur les effets et les mécanismes de la sophrologie caycédienne."
+research_title: Axes de recherche
+areas:
+  - {title: Recherche qualitative, text: "Phénodescription, Sophro Analyse Vivantielle Caycédienne (SAVC), codage des descriptions du vécu et validation inter-analystes."}
+  - {title: Recherche quantitative, text: "Échelles de mesure validées en langue française, psychométrie, études de cohorte et études cliniques."}
+  - {title: Dialogue interdisciplinaire, text: "Phénoménologie, recherche en première personne, neurosciences de la conscience, santé intégrative."}
+publications_title: Publications
+publications:
+  - {label: "Bulletin n° 2", title: "Le son et le phronème comme stratégies vivantielles"}
+  - {label: "Bulletin n° 1", title: "Bulletin du Conseil Scientifique, numéro 1"}
+news_title: Actualités
+news:
+  - {label: Octobre 2026, title: "Université d'automne Sofrocay, 23 au 25 octobre 2026 : première réunion plénière du Conseil"}
+blog_title: Blog
+blog_latest: Derniers articles du blog
+blog_all: Tous les articles
+contact_title: Contact

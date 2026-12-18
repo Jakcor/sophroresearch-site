@@ -1,0 +1,20 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign lang_posts = site.posts | where: "lang", page.lang -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ t.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: t.description | strip_html | strip_newlines | truncate: 160 }}">
+{%- if page.layout == "home" %}{% for l in site.langs %}
+<link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}/{{ l }}/">{% endfor %}{% endif %}
+<link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/{{ page.lang }}/">Sofrocay Research Unit<small>{{ t.council }}</small></a>
+  <nav><a href="/{{ page.lang }}/#research">{{ t.nav.research }}</a><a href="/{{ page.lang }}/#publications">{{ t.nav.publications }}</a><a href="/{{ page.lang }}/#news">{{ t.nav.news }}</a>{% if lang_posts.size > 0 %}<a href="/{{ page.lang }}/blog/">{{ t.nav.blog }}</a>{% endif %}<a href="/{{ page.lang }}/#contact">{{ t.nav.contact }}</a>
+    <span class="langs">{% for l in site.langs %}<a class="lang{% if l == page.lang %} current{% endif %}" href="/{{ l }}/" hreflang="{{ l }}" lang="{{ l }}" title="{{ site.data[l].name }}">{{ l | upcase }}</a>{% endfor %}</span></nav>
+</div></header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer><div class="wrap">{{ t.council }} · Sofrocay Research Unit</div></footer>
+</body></html>

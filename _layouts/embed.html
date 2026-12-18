@@ -1,0 +1,19 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign lang_posts = site.posts | where: "lang", page.lang -%}
+{"lang": {{ page.lang | jsonify }},
+ "council": {{ t.council | jsonify }},
+ "hero_title": {{ t.hero_title | jsonify }},
+ "hero_text": {{ t.hero_text | jsonify }},
+ "research_title": {{ t.research_title | jsonify }},
+ "areas": {{ t.areas | jsonify }},
+ "publications_title": {{ t.publications_title | jsonify }},
+ "publications": {{ t.publications | jsonify }},
+ "news_title": {{ t.news_title | jsonify }},
+ "news": {{ t.news | jsonify }},
+ "blog_title": {{ t.blog_latest | jsonify }},
+ "blog_all": {{ t.blog_all | jsonify }},
+ "blog_url": {{ site.url | append: "/" | append: page.lang | append: "/blog/" | jsonify }},
+ "posts": [{% for post in lang_posts limit: 5 %}{"title": {{ post.title | jsonify }}, "date": {{ post.date | date: "%Y-%m-%d" | jsonify }}, "url": {{ site.url | append: post.url | jsonify }}, "excerpt": {{ post.excerpt | strip_html | strip_newlines | truncatewords: 40 | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+ "contact_title": {{ t.contact_title | jsonify }},
+ "email": "researchunit@sophroresearch.org",
+ "site_url": {{ site.url | append: "/" | append: page.lang | append: "/" | jsonify }}}
